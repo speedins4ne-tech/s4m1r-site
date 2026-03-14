@@ -125,6 +125,34 @@ BUY PATOTEAM KEY
 <a href="https://wa.me/916352754892">📱 WhatsApp Contact</a>
 <a href="https://instagram.com/s4m1rh4re">📸 Instagram: s4m1rh4re</a>
 </div>
+  .buy-btn{
+  padding:10px 25px;
+  background:red;
+  color:white;
+  border:none;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.qr-popup{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+}
+
+.qr-content{
+  background:#111;
+  padding:20px;
+  border-radius:10px;
+  text-align:center;
+  color:white;
+}
 
 <div class="footer">
 PATO TEAM H4CK
@@ -134,3 +162,25 @@ PATO TEAM H4CK
 
 </body>
 </html>
+/s4m1r-site
+   index.html
+   qr-pay.jpg
+   <button onclick="showQR()" class="buy-btn">Buy</button>
+
+<div id="qrPopup" class="qr-popup">
+  <div class="qr-content">
+    <h2>Scan QR & Pay</h2>
+    <img src="qr-pay.jpg" alt="Payment QR Code" width="200">
+    <br>
+    <button onclick="closeQR()">Close</button>
+  </div>
+</div>
+<script>
+function showQR(){
+  document.getElementById("qrPopup").style.display="flex";
+}
+
+function closeQR(){
+  document.getElementById("qrPopup").style.display="none";
+}
+</script>
